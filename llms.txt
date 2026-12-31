@@ -11,3 +11,5 @@ Scope. Single equally likely label, maximally mixed on one of two complementary 
 - Use [The guessing and rejection laws](science/proof.md) for the rest of the derivation.
 - Follow [the study path](learning/README.md) for the educational source and milestones.
 - Check [attribution](references/README.md) and [finite verification](verification/README.md) before reusing a result.
+
+- Read [How many classical records?](science/record-size.md) for the separate qubit problem on arbitrary planes. For quantum return under a worst-plane requirement, derivative jumps of one sign obstruct any countable instrument. Discretizing rotations of complete instruments gives uniform approximation.

@@ -16,6 +16,12 @@ Guessing always gives a positive advantage, even with purely classical storage. 
 
 Run `python3 verification/check.py` at the repository root. See the [finite checks](verification/README.md) for requirements and expected output.
 
+## How many classical records?
+
+For a different task, [Late Support Quantum Compression](https://github.com/GoGoKo699/Late-Support-Quantum-Compression) supplies the decoder scores for returning a qubit on a later-disclosed complex two-plane. Our projection instrument attains both worst-plane optima. In four dimensions with two memory levels, exact success **2/5** and deterministic Bell fidelity **303/350** can each be approached with finite records but neither can be attained even with countably many labels.
+
+[Joint calculation](science/record-size.md) · [Finite test](verification/check_records.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

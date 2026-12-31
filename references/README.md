@@ -12,3 +12,7 @@
 The comparison covers these specific results. It is not a claim of exhaustive priority.
 
 [Scientific guide](../science/README.md) · [Educational source](../learning/README.md)
+
+## Quantum return after plane disclosure
+
+[Late Support Quantum Compression, single-branch formulas](https://github.com/GoGoKo699/Late-Support-Quantum-Compression/blob/cda7e40e615a5d018a93733a8c9cffb01ca4bc14/science/model.md) supplies the two qubit scores. [Oi](https://arxiv.org/abs/1404.3784) treats probabilistic reversal. [Hayden and Penington](https://arxiv.org/abs/1706.09434) study approximate subspace recovery asymptotically. The [record-size argument](../science/record-size.md) asks about exact attainment of two finite worst-plane values.

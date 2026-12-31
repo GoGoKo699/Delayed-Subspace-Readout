@@ -8,4 +8,6 @@ Refine branches to Kraus operators. Pulled-back decision effects split the branc
 
 **Boundary.** Single equally likely label, maximally mixed on one of two complementary half spaces, a late exact classical projector, branchwise dimension m and free classical records.
 
+[How many classical records?](record-size.md) · For quantum return under a worst-plane requirement, derivative jumps of one sign obstruct any countable instrument. Discretizing rotations of complete instruments gives uniform approximation.
+
 [Overview](../README.md) · [Comparison with prior results](../references/README.md) · [Checks](../verification/README.md)
