@@ -1,0 +1,21 @@
+# Reading a subspace label after the basis arrives
+
+How much quantum memory does a receiver need when the choice of basis arrives late? A source encodes a fair bit in the maximally mixed state of one of two complementary half-dimensional subspaces. The orientation is uniform. The receiver stores one specimen before learning the orientation.
+
+A single compression scheme is optimal for every reward for a right answer, a wrong answer and a rejection. Measure a randomly oriented rank-m subspace with a classical record of the outcome, retaining the projected system. Then diagonalize the disclosed projector inside the memory.
+
+| Memory dimension m in input dimension d | Best probability of a conclusive, error-free answer |
+| --- | --- |
+| At most d/2 | 0 |
+| Above d/2 | 2−d/m |
+| d | 1 |
+
+Guessing always gives a positive advantage, even with purely classical storage. At half dimension the optimal guessing probability tends to 1/2 + 1/π as d grows, while any error-free reader must still reject every trial.
+
+[The optimal instrument](science/model.md) · [The guessing and rejection laws](science/proof.md) · [Scientific guide](science/README.md) · [30 learning milestones](learning/README.md) · [Sources](references/README.md)
+
+Run `python3 verification/check.py` at the repository root. See the [finite checks](verification/README.md) for requirements and expected output.
+
+## Purpose and contact
+
+This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
