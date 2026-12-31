@@ -17,3 +17,7 @@ Spectral mass and bias quadrature verified.
 The finite tests build planes from a fixed Gaussian seed and use an independent singular-value expression for the guessing probability. The endpoint threshold is 10⁻¹⁰. Midpoint quadrature after a trigonometric substitution checks the continuous density plus atoms at fractions 1/4, 1/2 and 3/4. These checks cannot establish instrument optimality or random matrix convergence.
 
 [Script](check.py) · [Analytical argument](../science/README.md)
+
+## How many classical records?
+
+Run `python3 verification/check_records.py` from the root. The [two-block example](check_records.py) evaluates both scores from singular values. The printed derivative jumps are 1 for Bell fidelity and −2 for exact success, within 10⁻⁸ at step 10⁻⁵. This illustrates the [one-sided argument](../science/record-size.md) on a particular complete instrument.

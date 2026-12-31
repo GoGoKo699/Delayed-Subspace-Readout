@@ -11,6 +11,8 @@ Use [John Watrous, The Theory of Quantum Information, 2018 pre-publication editi
 
 Imagine a drawer of possible measurement axes. The axis is chosen before storage but named afterwards. Watrous treats a known binary experiment. Here the same early instrument must work for every orientation. Pull the late decision back through a Kraus operator and optimize a split of its effect. Rotational averaging makes every retained singular direction equally useful. Only then can the binary decision be treated as a textbook problem.
 
+To move from a bit to a returned qubit, use Watrous §§2.2.2 and 3.2.1. Refine each classical outcome into Kraus branches and square the fidelity against a pure Bell pair. Compare the mean score with the score on a plane passing through the kernel of one branch.
+
 ## Background and preliminaries
 
 The first 12 milestones build the language of the experiment. The remaining 18 follow its argument through the operational conclusion. Each step builds on the preceding one unless earlier steps are listed separately.
@@ -196,3 +198,5 @@ Builds on M28 · [The guessing and rejection laws](../science/proof.md)
 Use the same physical compression for every error penalty, but read the spectral tails for a cautious decision and the whole spectrum for forced guesses.
 
 Builds on M21, M25, M29 · [The guessing and rejection laws](../science/proof.md)
+
+Extend M30 to quantum return. Vary the angle of one disclosed direction through a branch kernel and compare the two one-sided slopes. Use the [record-size theorem](../science/record-size.md) to explain why discretizing a complete instrument preserves normalization.
