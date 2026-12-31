@@ -12,7 +12,7 @@ To see the target, refine each branch to one Kraus operator A. This preserves co
 
 ```math
 \lambda_{\min}(G),\qquad
-\frac{\operatorname{tr}G+2\sqrt{\det G}}{4}.
+\frac{\mathrm{tr}\,G+2\sqrt{\det G}}{4}.
 ```
 
 Both are concave and homogeneous in the effect. The [support averaging argument](model.md) therefore bounds each Haar average by the score of the uniform rank-m projection instrument with effect density (d/m)Q. This instrument attains the same value for every plane by covariance. The [joint calculation](https://github.com/GoGoKo699/Late-Support-Quantum-Compression/blob/main/science/arbitrary-planes.md) gives 2/5 and 303/350 at d=4, m=2.
