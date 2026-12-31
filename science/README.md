@@ -1,0 +1,11 @@
+# Scientific guide
+
+What coherent memory buys a reliable yes or no when the orientation of a random binary test is announced after storage?
+
+Refine branches to Kraus operators. Pulled-back decision effects split the branch Gram matrix, making each support function concave and homogeneous. Haar symmetry flattens the spectrum on a fixed support. The optimal readout is classical after diagonalizing the compressed projection. Its endpoint eigenvalues control exact answers.
+
+[The optimal instrument](model.md) · [The guessing and rejection laws](proof.md)
+
+**Boundary.** Single equally likely label, maximally mixed on one of two complementary half spaces, a late exact classical projector, branchwise dimension m and free classical records.
+
+[Overview](../README.md) · [Comparison with prior results](../references/README.md) · [Checks](../verification/README.md)

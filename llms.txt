@@ -1,0 +1,13 @@
+# Reading a subspace label after the basis arrives
+
+How much quantum memory does a receiver need when the choice of basis arrives late? A source encodes a fair bit in the maximally mixed state of one of two complementary half-dimensional subspaces. The orientation is uniform. The receiver stores one specimen before learning the orientation.
+
+Random subspace compression optimizes both guessing and unambiguous readout of a delayed Haar half-space label, with zero conclusive probability up to half the input dimension and a positive guessing advantage throughout.
+
+Scope. Single equally likely label, maximally mixed on one of two complementary half spaces, a late exact classical projector, branchwise dimension m and free classical records.
+
+- Read [the overview](README.md) for the physical task.
+- Start with [The optimal instrument](science/model.md) for conventions and the first reduction.
+- Use [The guessing and rejection laws](science/proof.md) for the rest of the derivation.
+- Follow [the study path](learning/README.md) for the educational source and milestones.
+- Check [attribution](references/README.md) and [finite verification](verification/README.md) before reusing a result.
