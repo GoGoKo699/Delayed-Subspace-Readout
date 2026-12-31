@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: 'cfd5db7fa9c5f52fb8ae29e47af4625ddaa0d410'
+      CAPTURE_REVISION: '98f79cd73fa6cb7307e774c1c4bfdc20f89f06ff'
       PROOF_PAGE: 'science/record-size.md'
     steps:
       - name: Check out validation helper source
