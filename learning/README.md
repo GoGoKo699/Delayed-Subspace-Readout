@@ -200,3 +200,13 @@ Use the same physical compression for every error penalty, but read the spectral
 Builds on M21, M25, M29 · [The guessing and rejection laws](../science/proof.md)
 
 Extend M30 to quantum return. Vary the angle of one disclosed direction through a branch kernel and compare the two one-sided slopes. Use the [record-size theorem](../science/record-size.md) to explain why discretizing a complete instrument preserves normalization.
+
+<a name="finite-record"></a>
+
+## How many classical records support a quantum memory?
+
+A receiver can keep eight quantum levels for an input of dimension 512. On the scale of powers of two, how many distinct labels restore the unlimited-record guessing law?
+
+**Solution.** The two estimates cross at L = 512/8 = 64. At that value partition the input into 64 orthogonal eight-dimensional blocks and retain the block index. Halving the number of classical bits gives eight labels and loses a factor of order the square root of eight in bias.
+
+[Full argument](../science/finite-record.md) · [Check the calculation](../verification/check_finite_record.py)

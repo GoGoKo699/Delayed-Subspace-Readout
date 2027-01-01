@@ -22,6 +22,12 @@ For a different task, [Late Support Quantum Compression](https://github.com/GoGo
 
 [Joint calculation](science/record-size.md) · [Finite test](verification/check_records.py)
 
+## How many classical records support a quantum memory?
+
+For a Haar half-space bit with m quantum levels and L classical records, the optimal guessing bias has order min(√(m/d), m√L/d) except for the trivial one-state memory.
+
+[Derivation and scope](science/finite-record.md) · [Worked example](learning/README.md#finite-record) · [Finite check](verification/check_finite_record.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

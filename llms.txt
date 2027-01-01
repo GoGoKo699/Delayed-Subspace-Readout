@@ -13,3 +13,7 @@ Scope. Single equally likely label, maximally mixed on one of two complementary 
 - Check [attribution](references/README.md) and [finite verification](verification/README.md) before reusing a result.
 
 - Read [How many classical records?](science/record-size.md) for the separate qubit problem on arbitrary planes. For quantum return under a worst-plane requirement, derivative jumps of one sign obstruct any countable instrument. Discretizing rotations of complete instruments gives uniform approximation.
+
+How many classical records support a quantum memory?
+For a Haar half-space bit with m quantum levels and L classical records, the optimal guessing bias has order min(√(m/d), m√L/d) except for the trivial one-state memory.
+Read science/finite-record.md for the proof, learning/README.md for the exercise and verification/README.md for the check.
