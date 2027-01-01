@@ -21,3 +21,9 @@ The finite tests build planes from a fixed Gaussian seed and use an independent 
 ## How many classical records?
 
 Run `python3 verification/check_records.py` from the root. The [two-block example](check_records.py) evaluates both scores from singular values. The printed derivative jumps are 1 for Bell fidelity and −2 for exact success, within 10⁻⁸ at step 10⁻⁵. This illustrates the [one-sided argument](../science/record-size.md) on a particular complete instrument.
+
+## How many classical records support a quantum memory?
+
+[Proof](../science/finite-record.md)
+
+Run `python3 verification/check_finite_record.py` from the repository root with NumPy. The test computes the Haar second-moment identity from a finite orthonormal matrix basis and checks it against sampled projectors. The final line is `OK`. The finite test illustrates the argument. The general guarantee follows from the proof.

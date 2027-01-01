@@ -11,3 +11,7 @@ Refine branches to Kraus operators. Pulled-back decision effects split the branc
 [How many classical records?](record-size.md) · For quantum return under a worst-plane requirement, derivative jumps of one sign obstruct any countable instrument. Discretizing rotations of complete instruments gives uniform approximation.
 
 [Overview](../README.md) · [Comparison with prior results](../references/README.md) · [Checks](../verification/README.md)
+
+## [How many classical records support a quantum memory?](finite-record.md)
+
+For a Haar half-space bit with m quantum levels and L classical records, the optimal guessing bias has order min(√(m/d), m√L/d) except for the trivial one-state memory.
