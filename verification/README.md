@@ -27,3 +27,7 @@ Run `python3 verification/check_records.py` from the root. The [two-block exampl
 [Proof](../science/finite-record.md)
 
 Run `python3 verification/check_finite_record.py` from the repository root with NumPy. The test computes the Haar second-moment identity from a finite orthonormal matrix basis and checks it against sampled projectors. The final line is `OK`. The finite test illustrates the argument. The general guarantee follows from the proof.
+
+## What does forbidding the classical record cost?
+
+From the project root run `python3 verification/check_one_record.py` with assertions enabled. Expect `OK` on the final line. The [derivation](../science/one-record.md) explains the finite example and its limits.

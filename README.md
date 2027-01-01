@@ -28,6 +28,12 @@ For a Haar half-space bit with m quantum levels and L classical records, the opt
 
 [Derivation and scope](science/finite-record.md) · [Worked example](learning/README.md#finite-record) · [Finite check](verification/check_finite_record.py)
 
+## What does forbidding the classical record cost?
+
+With no stored classical label and m smaller than d, optimal error-free Haar half-space acceptance is 2 max(0,m−1−d/2)/d, with a sharp penalty of one memory level before any success.
+
+[Derivation](science/one-record.md) · [Worked connection](learning/README.md) · [Finite check](verification/check_one_record.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
