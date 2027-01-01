@@ -15,3 +15,7 @@ Refine branches to Kraus operators. Pulled-back decision effects split the branc
 ## [How many classical records support a quantum memory?](finite-record.md)
 
 For a Haar half-space bit with m quantum levels and L classical records, the optimal guessing bias has order min(√(m/d), m√L/d) except for the trivial one-state memory.
+
+## [What does forbidding the classical record cost?](one-record.md)
+
+With no stored classical label and m smaller than d, optimal error-free Haar half-space acceptance is 2 max(0,m−1−d/2)/d, with a sharp penalty of one memory level before any success.

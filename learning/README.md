@@ -210,3 +210,9 @@ A receiver can keep eight quantum levels for an input of dimension 512. On the s
 **Solution.** The two estimates cross at L = 512/8 = 64. At that value partition the input into 64 orthogonal eight-dimensional blocks and retain the block index. Halving the number of classical bits gives eight labels and loses a factor of order the square root of eight in bias.
 
 [Full argument](../science/finite-record.md) · [Check the calculation](../verification/check_finite_record.py)
+
+## What does forbidding the classical record cost?
+
+Count dimensions after projecting an unknown half-space through the memory map. An outcome with conclusive support must be orthogonal to the entire wrong image. Track the extra level needed when the operation cannot leave a classical label.
+
+[Follow the argument](../science/one-record.md) · [Check the example](../verification/check_one_record.py)
